@@ -1,0 +1,21 @@
+{
+  "name": "subdomain-javascript",
+  "version": "1.0.0",
+  "description": "Public Domain Registration Service for subdomainjavascript.net",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jdjdhdh82727/subdomain-javascript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jdjdhdh82727/subdomain-javascript/issues"
+  },
+  "homepage": "https://github.com/jdjdhdh82727/subdomain-javascript#readme",
+  "engines": {
+    "node": ">=20"
+  }
+}
